@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\backend",
+    "\\backend\\CineReserve.API",
+    "\\backend\\CineReserve.API\\DTOs",
+    "\\backend\\CineReserve.API\\Migrations",
+    "\\backend\\CineReserve.API\\Models",
+    "\\backend\\CineReserve.API\\Services",
+    "\\frontend",
+    "\\frontend\\cine-reserve-ui",
+    "\\frontend\\cine-reserve-ui\\src"
+  ],
+  "SelectedNode": "\\backend\\CineReserve.API\\Models\\Seat.cs",
+  "PreviewInSolutionExplorer": false
+}

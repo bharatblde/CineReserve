@@ -1,0 +1,210 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\HCL\\CineReserve\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\HCL\\CineReserve\\backend\\CineReserve.API\\CineReserve.API.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\CineReserve.API\\CineReserve.API.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\CineReserve.API\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\HCL\\CineReserve\\backend\\CineReserve.API\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\CineReserve.API\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Data\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\CineReserve.API\\Data\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Models\\TicketDetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\CineReserve.API\\Models\\TicketDetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Models\\Booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\CineReserve.API\\Models\\Booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\CineReserve.API\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Models\\Seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\CineReserve.API\\Models\\Seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Models\\Showtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\CineReserve.API\\Models\\Showtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Models\\Movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\CineReserve.API\\Models\\Movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Models\\NewFile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\CineReserve.API\\Models\\NewFile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CineReserve.API.csproj",
+              "DocumentMoniker": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\CineReserve.API.csproj",
+              "RelativeDocumentMoniker": "backend\\CineReserve.API\\CineReserve.API.csproj",
+              "ToolTip": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\CineReserve.API.csproj",
+              "RelativeToolTip": "backend\\CineReserve.API\\CineReserve.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-16T04:30:37.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Program.cs",
+              "RelativeDocumentMoniker": "backend\\CineReserve.API\\Program.cs",
+              "ToolTip": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Program.cs",
+              "RelativeToolTip": "backend\\CineReserve.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:59:15.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "backend\\CineReserve.API\\Models\\Movie.cs",
+              "ToolTip": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Models\\Movie.cs",
+              "RelativeToolTip": "backend\\CineReserve.API\\Models\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:50:36.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "backend\\CineReserve.API\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "backend\\CineReserve.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:56:14.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\appsettings.json",
+              "RelativeDocumentMoniker": "backend\\CineReserve.API\\appsettings.json",
+              "ToolTip": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\appsettings.json",
+              "RelativeToolTip": "backend\\CineReserve.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-16T03:57:17.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Models\\User.cs",
+              "RelativeDocumentMoniker": "backend\\CineReserve.API\\Models\\User.cs",
+              "ToolTip": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Models\\User.cs",
+              "RelativeToolTip": "backend\\CineReserve.API\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:52:40.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "backend\\CineReserve.API\\Models\\Booking.cs",
+              "ToolTip": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Models\\Booking.cs",
+              "RelativeToolTip": "backend\\CineReserve.API\\Models\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:53:08.112Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Showtime.cs",
+              "DocumentMoniker": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Models\\Showtime.cs",
+              "RelativeDocumentMoniker": "backend\\CineReserve.API\\Models\\Showtime.cs",
+              "ToolTip": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Models\\Showtime.cs",
+              "RelativeToolTip": "backend\\CineReserve.API\\Models\\Showtime.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:51:39.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Seat.cs",
+              "DocumentMoniker": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Models\\Seat.cs",
+              "RelativeDocumentMoniker": "backend\\CineReserve.API\\Models\\Seat.cs",
+              "ToolTip": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Models\\Seat.cs",
+              "RelativeToolTip": "backend\\CineReserve.API\\Models\\Seat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:52:13.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TicketDetail.cs",
+              "DocumentMoniker": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Models\\TicketDetail.cs",
+              "RelativeDocumentMoniker": "backend\\CineReserve.API\\Models\\TicketDetail.cs",
+              "ToolTip": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Models\\TicketDetail.cs",
+              "RelativeToolTip": "backend\\CineReserve.API\\Models\\TicketDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:53:41.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NewFile",
+              "DocumentMoniker": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Models\\NewFile",
+              "RelativeDocumentMoniker": "backend\\CineReserve.API\\Models\\NewFile",
+              "ToolTip": "D:\\HCL\\CineReserve\\backend\\CineReserve.API\\Models\\NewFile",
+              "RelativeToolTip": "backend\\CineReserve.API\\Models\\NewFile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-16T03:50:12.827Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
